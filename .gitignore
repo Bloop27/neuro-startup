@@ -1,0 +1,26 @@
+# Игнорировать папку tmp и всё, что в ней
+tmp/
+*/tmp/
+**/tmp/
+
+# Игнорировать файлы, заканчивающиеся на _old
+*_old
+*_old.*
+**_old
+**_old.*
+
+# Игнорировать файлы, заканчивающиеся на _backup
+*_backup
+*_backup.*
+**_backup
+**_backup.*
+
+# Игнорировать системные файлы Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Игнорировать системные файлы Mac
+.DS_Store
+.AppleDouble
+.LSOverride
